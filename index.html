@@ -4,46 +4,147 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aartik Sarma</title>
-  <meta name="description" content="Physician-scientist at UCSF working on critical illness, data science and AI.">
+  <meta name="description" content="Aartik Sarma is a lung and critical care physician at UCSF who uses large-scale hospital data and AI to learn which treatments help which critically ill patients.">
   <meta name="color-scheme" content="light dark">
-  <style>
-    :root {
-      --bg: #ffffff;
-      --text: #1a1a1a;
-      --muted: #6b6b6b;
-      --link: #1f5fbf;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #121212;
-        --text: #ececec;
-        --muted: #9a9a9a;
-        --link: #8ab4f8;
-      }
-    }
-    html { background: var(--bg); color: var(--text); }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.5;
-    }
-    main { max-width: 36rem; padding: 2rem 1.5rem; }
-    h1 { font-size: 2rem; font-weight: 600; margin: 0 0 0.5rem; }
-    p { margin: 0 0 1rem; font-size: 1.1rem; }
-    .muted { color: var(--muted); }
-    a { color: var(--link); }
-  </style>
+  <link rel="canonical" href="https://aartiksarma.com/">
+  <meta property="og:title" content="Aartik Sarma">
+  <meta property="og:description" content="Lung and critical care physician at UCSF. Hospital data, AI and intensive care.">
+  <meta property="og:url" content="https://aartiksarma.com/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Aartik Sarma</h1>
-    <p>Physician-scientist at UCSF working on critical illness, data science and AI.</p>
-    <p class="muted">A full site is coming soon.</p>
-    <p><a href="mailto:Aartik.Sarma@ucsf.edu">Aartik.Sarma@ucsf.edu</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="name"><a href="#top">Aartik Sarma</a></p>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#talks">Talks and press</a>
+        <a href="#service">Service</a>
+        <a href="#bio">Bio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <!-- INTRO -->
+    <section id="top" class="intro">
+      <!-- PLACEHOLDER: headshot. Add images/headshot.jpg (square, about 600 px) and remove the "placeholder" class. -->
+      <div class="portrait placeholder" role="img" aria-label="Headshot to come">Headshot</div>
+      <div>
+        <h1>Aartik Sarma, MD</h1>
+        <p class="role">Lung and critical care physician, UCSF</p>
+        <p class="lede">I'm a physician who cares for critically ill patients at UCSF. I use large-scale hospital data, computation and AI to learn which treatments help which patients in intensive care.</p>
+        <p class="links">
+          <!-- PLACEHOLDER: confirm sarmalab.ucsf.edu resolves (UCSF IT mapping pending) before going live. -->
+          <a href="https://sarmalab.ucsf.edu">Lab</a>
+          <!-- PLACEHOLDER: confirm the Substack address before going live. -->
+          <a href="https://aartik.substack.com">Substack</a>
+          <a href="mailto:Aartik.Sarma@ucsf.edu">Email</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- NOW -->
+    <section aria-labelledby="now-h">
+      <h2 id="now-h">Now</h2>
+      <ul class="plain">
+        <li>Co-chair of the I-SPY ARDS Agents Committee, which helps choose which treatments a national trial for severe lung injury tests.</li>
+        <li>Leading UCSF's site in CLIF, a consortium of 14 sites that record intensive care data in a common format.</li>
+        <li>Writing about AI, medicine and science on <a href="https://aartik.substack.com">Substack</a>.</li>
+      </ul>
+    </section>
+
+    <!-- WORK: short, plain summaries. The science, people and papers live on the lab site. -->
+    <section id="work" aria-labelledby="work-h">
+      <h2 id="work-h">Work</h2>
+      <p>My work asks a practical question: which treatments help which critically ill patients? The science behind it, with papers, data and code, is on <a href="https://sarmalab.ucsf.edu">my lab's site</a>.</p>
+      <dl class="themes">
+        <dt>Learning from every intensive care unit</dt>
+        <dd>Through CLIF, hospitals record intensive care data in a common format. The data stays at each site, so a finding at one hospital can be checked at the others.</dd>
+
+        <dt>Why the same illness behaves differently</dt>
+        <dd>Two patients with the same diagnosis can respond in opposite ways to the same treatment. I look for the differences that matter, so that trials and doctors can match treatments to patients. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12700240/">Two types of severe lung injury differ inside the lungs, not only in the blood.</a></dd>
+
+        <dt>Breathing machines and lung injury</dt>
+        <dd>Breathing machines keep patients alive when their lungs fail, but the wrong settings can injure the lungs further. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12313249/">The standard formula for setting them overestimates lung size in patients who are older, shorter, female or non-White.</a></dd>
+
+        <dt>Trustworthy AI for intensive care</dt>
+        <dd>AI tools help only if they work for every patient and their errors are understood. I build and test such tools, and I study when and why they fail.</dd>
+      </dl>
+    </section>
+
+    <!-- WRITING: essays live on Substack. This section points there and keeps a short list of public pieces. -->
+    <section id="writing" aria-labelledby="writing-h">
+      <h2 id="writing-h">Writing</h2>
+      <p>I write essays and shorter notes on AI, medicine and how we fund and run science at <a href="https://aartik.substack.com">Substack</a>. Longer pieces with code or interactive figures will live here.</p>
+      <ul class="dated">
+        <li><span class="date">May 2026</span> <span><a href="https://opmed.doximity.com/articles/an-open-letter-from-the-medical-community-on-america-s-road-deaths">An open letter from the medical community on America's road deaths</a>, Doximity Op-Med. Founding signatory.</span></li>
+        <li><span class="date">2024</span> <span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11325238/">An emerging racial disparity in US traffic deaths</a>, JAMA Surgery.</span></li>
+      </ul>
+    </section>
+
+    <!-- TALKS AND PRESS -->
+    <section id="talks" aria-labelledby="talks-h">
+      <h2 id="talks-h">Talks and press</h2>
+      <ul class="dated">
+        <li><span class="date">Aug 2026</span> <span><a href="https://open.spotify.com/episode/6p2iAQijLGrkPB3jlJ3Eri">How data science and precision medicine work together in intensive care</a>, ATS Breathe Easy podcast.</span></li>
+        <li><span class="date">Aug 2026</span> <span>Algorithmic bias modifies the effects of lung-protective ventilation. Invited talk, Emerging Investigators in Precision Critical Care Medicine symposium, Stanford.</span></li>
+        <li><span class="date">Jul 2026</span> <span><a href="https://podcasts.apple.com/in/podcast/dr-aartik-sarma-ucsf-on-stripes-%24500m-bet-to-cure-the/id1759267211?i=1000775291650">Why colds and flu are so hard to beat, and where a new $500 million effort to stop them should spend its money</a>, Lifers with Christina Farr.</span></li>
+        <li><span class="date">Nov 2025</span> <span><a href="https://www.secondopinion.media/roundup-are-we-designing-connection-or-escaping-it-ai-teens-and-the-future-of-being-human/">Four questions on AI in medicine</a>, Second Opinion Media.</span></li>
+      </ul>
+    </section>
+
+    <!-- SERVICE: roles a policy reader would ask about. Trial-site roles, working groups and peer review are on the lab site. -->
+    <section id="service" aria-labelledby="service-h">
+      <h2 id="service-h">Service</h2>
+      <ul class="plain">
+        <li>Co-chair, I-SPY ARDS Agents Committee.</li>
+        <li>UCSF site lead and steering committee member, CLIF.</li>
+        <li>Core faculty, UCSF Center for Precision Research for Critical Care and the UCSF/UC Berkeley Joint Program in Computational Precision Health.</li>
+        <!-- PLACEHOLDER: testimony, public comment letters and advisory roles go here as they happen. -->
+      </ul>
+    </section>
+
+    <!-- BIO: for anyone introducing him. -->
+    <section id="bio" aria-labelledby="bio-h">
+      <h2 id="bio-h">Bio</h2>
+      <p class="muted">For introductions and programs. <!-- PLACEHOLDER: add headshot and CV files, then uncomment: <a href="images/headshot.jpg">Download headshot</a> · <a href="cv.pdf">CV (PDF)</a> --></p>
+
+      <h3>Short</h3>
+      <p>Aartik Sarma, MD, is a critical care physician and assistant professor at UCSF. He uses large-scale hospital data and AI to improve care for critically ill patients.</p>
+
+      <details>
+        <summary>Medium</summary>
+        <p>Aartik Sarma, MD, is a lung and critical care physician and assistant professor of medicine at UCSF. He uses large-scale hospital data and machine learning to learn which treatments help which critically ill patients, especially those on breathing machines. He leads UCSF's site in CLIF, a consortium of 14 sites that share a common format for intensive care data, and cares for patients in UCSF's intensive care units. He trained at Brown, Harvard Medical School, Massachusetts General Hospital and UCSF.</p>
+      </details>
+
+      <details>
+        <summary>Long</summary>
+        <p>Aartik Sarma, MD, is a lung and critical care physician and assistant professor of medicine at the University of California, San Francisco. He works where intensive care meets data science: he uses electronic health records, medical images and molecular data, with machine learning and causal inference, to learn which treatments help which critically ill patients. Much of his recent work concerns mechanical ventilation, the breathing machines that support patients whose lungs fail.</p>
+        <p>Dr. Sarma leads UCSF's site in CLIF, a consortium of 14 sites that record intensive care data in a common format, and serves on its steering committee. He builds open-source tools for analyzing that data across sites. He co-chairs the I-SPY ARDS Agents Committee, which helps choose which treatments a national trial for severe lung injury tests, and is core faculty in UCSF's Center for Precision Research for Critical Care and the UCSF/UC Berkeley Joint Program in Computational Precision Health.</p>
+        <p>He studied biomedical engineering and public policy at Brown University, earned his MD at Harvard Medical School and a master's in clinical research at UCSF, and trained in internal medicine at Massachusetts General Hospital and in pulmonary and critical care medicine at UCSF. He cares for critically ill patients in UCSF's intensive care units. He is also a limited partner in Scrub Capital, a venture fund whose clinician investors give input on potential investments.</p>
+      </details>
+    </section>
+
+    <!-- CONTACT: one channel, by his choice. -->
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>Email is the best way to reach me: <a href="mailto:Aartik.Sarma@ucsf.edu">Aartik.Sarma@ucsf.edu</a>. Please say what you're writing about: an interview, a talk, a policy question or something else. For speaking requests, include the event, audience and date.</p>
+      <p>Students and trainees interested in research positions can find details on <a href="https://sarmalab.ucsf.edu">my lab's site</a>.</p>
+      <p class="muted">I can't give medical advice by email.</p>
+    </section>
+
   </main>
+
+  <footer class="wrap site-footer">
+    <p>Views here are my own and not those of UCSF.</p>
+    <p>Updated December 2026.</p>
+  </footer>
 </body>
 </html>
