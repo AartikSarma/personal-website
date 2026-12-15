@@ -26,7 +26,7 @@ body {
   line-height: 1.65;
 }
 
-main { max-width: 38rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
+main { max-width: 38rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
 
 h1 { font-size: 1.9rem; font-weight: 600; line-height: 1.2; margin: 0 0 1.5rem; }
 h2 { font-size: 1.05rem; font-weight: 600; margin: 2rem 0 0.5rem; }
@@ -43,3 +43,20 @@ footer { margin-top: 2.5rem; font-size: 0.9rem; color: var(--muted); }
   body { font-size: 1.05rem; }
   main { padding-top: 2.5rem; }
 }
+
+/* Menu */
+header { max-width: 38rem; margin: 0 auto; padding: 1.25rem 1.25rem 0; }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem 1.25rem; font-size: 0.95rem; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: var(--text); }
+
+/* Headshot and title */
+.intro { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.75rem; }
+.intro h1 { margin: 0; }
+.title { color: var(--muted); margin: 0.25rem 0 0; font-size: 1rem; }
+.portrait { width: 6.5rem; height: 6.5rem; border-radius: 50%; object-fit: cover; flex: none; }
+.portrait.placeholder {
+  display: flex; align-items: center; justify-content: center;
+  border: 1px dashed var(--muted); color: var(--muted); font-size: 0.8rem;
+}
+footer p { margin: 0 0 0.25rem; }
