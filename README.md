@@ -10,4 +10,4 @@ Plain HTML and CSS: `index.html`, `bio.html` and `style.css`. No build step. Ope
 
 ## Placeholders
 
-Search `index.html` and `bio.html` for `PLACEHOLDER` to find items still to fill in (headshot, CV, lab and Substack addresses to confirm, a line on life outside work).
+Search `index.html` and `bio.html` for `PLACEHOLDER` to find items still to fill in (CV, lab and Substack addresses to confirm, a line on life outside work).
