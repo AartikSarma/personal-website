@@ -1,19 +1,21 @@
-/* aartiksarma.com: a few paragraphs of plain text. No frameworks, web fonts or tracking. */
+/* aartiksarma.com: a few paragraphs of plain text. No frameworks or tracking.
+   Shares its fonts and colours with the Substack; see STYLE.md. */
 
 :root {
-  --bg: #fdfcfa;
-  --text: #1c1c1c;
-  --muted: #6b6b6b;
-  --link: #1d4f91;
-  --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, Cambria, serif;
+  --bg: #ffffff;
+  --text: #1e1b1f;
+  --muted: #68626c;
+  --link: #7a2f68;
+  --serif: "Spectral", Georgia, Cambria, serif;
+  --display: "Lora", Georgia, Cambria, serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141414;
-    --text: #e8e6e3;
-    --muted: #a3a09b;
-    --link: #8fb4e8;
+    --bg: #17141a;
+    --text: #ece7ee;
+    --muted: #a79fab;
+    --link: #d7a1c8;
   }
 }
 
@@ -22,17 +24,17 @@ html { background: var(--bg); color: var(--text); }
 body {
   margin: 0;
   font-family: var(--serif);
-  font-size: 1.15rem;
-  line-height: 1.65;
+  font-size: 1.2rem;
+  line-height: 1.6;
 }
 
 main { max-width: 38rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
 
-h1 { font-size: 1.9rem; font-weight: 600; line-height: 1.2; margin: 0 0 1.5rem; }
-h2 { font-size: 1.05rem; font-weight: 600; margin: 2rem 0 0.5rem; }
+h1 { font-family: var(--display); font-size: 1.9rem; font-weight: 600; line-height: 1.2; margin: 0 0 1.5rem; }
+h2 { font-family: var(--display); font-size: 1.1rem; font-weight: 600; margin: 2rem 0 0.5rem; }
 p { margin: 0 0 1.25rem; }
 
-a { color: var(--link); text-underline-offset: 0.15em; }
+a { color: var(--link); text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
 
 .placeholder { color: var(--muted); font-style: italic; }
 .back { font-size: 0.95rem; margin-bottom: 2rem; }
