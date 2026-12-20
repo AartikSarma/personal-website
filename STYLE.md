@@ -3,9 +3,8 @@
 One look for the personal site and the blog. It is kept apart from the lab site and from UCSF's brand: no UCSF blues, teal or fonts.
 
 ## Type
-- Headings and titles: **Lora**, semibold (600).
-- Body text: **Spectral**, regular (400) and italic.
-- Both are free Google Fonts that Substack offers in its theme editor.
+- **Roboto Slab** throughout: bold (700) for headings and titles, regular (400) for body text.
+- This is the font the Substack already uses, so the two match.
 
 ## Colour
 | Use | Light | Dark (site only) |
@@ -24,6 +23,6 @@ Use the accent sparingly, for links and the subscribe button. Blue on the backgr
 ## Substack settings
 In Substack, open Settings, then Website, then the theme editor.
 - **Colours:** keep the background at `#F4F0E7` and the accent at `#2B65A0`. Set Header, Footer and Welcome to `#F4F0E7` where the theme shows them.
-- **Fonts:** replace the slab serif. Headings and post titles: Lora. Body (Editorial): Spectral. Navigation: Spectral. If Spectral isn't offered for body text in your theme, use Lora.
+- **Fonts:** keep Roboto Slab, which it already uses.
 - **Logo:** keep the Golden Gate Bridge photo. Leave the wordmark empty.
 - **Buttons:** solid, with little rounding.
