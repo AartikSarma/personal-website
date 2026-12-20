@@ -18,13 +18,12 @@ One look for the personal site and the blog. It is kept apart from the lab site 
 Use the accent sparingly, for links and the subscribe button. Blue on the background is 5.3:1, and white text on blue buttons is 6.1:1. Both pass WCAG AA.
 
 ## Mark
-- A white serif "A" on a blue square. Files: `favicon.svg`, `apple-touch-icon.png` and `brand/substack-logo-512.png`.
-- No wordmark. Write the name in Lora instead.
-- `brand/make-icons.py` rebuilds the icons.
+- The Golden Gate Bridge photo used as the Substack logo. The site's browser-tab icon is `favicon.png`, cut from that photo.
+- An unused alternative, a white serif "A" on a blue square, is in `brand/` with `brand/make-icons.py`.
 
 ## Substack settings
 In Substack, open Settings, then Website, then the theme editor.
 - **Colours:** keep the background at `#F4F0E7` and the accent at `#2B65A0`. Set Header, Footer and Welcome to `#F4F0E7` where the theme shows them.
 - **Fonts:** replace the slab serif. Headings and post titles: Lora. Body (Editorial): Spectral. Navigation: Spectral. If Spectral isn't offered for body text in your theme, use Lora.
-- **Logo:** upload `brand/substack-logo-512.png` in place of the Golden Gate photo, so both sites share one mark. Leave the wordmark empty.
+- **Logo:** keep the Golden Gate Bridge photo. Leave the wordmark empty.
 - **Buttons:** solid, with little rounding.
