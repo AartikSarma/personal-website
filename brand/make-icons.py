@@ -3,7 +3,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.basePen import BasePen
 from fontTools.pens.boundsPen import BoundsPen
 from PIL import Image, ImageDraw
-PLUM=(0x7a,0x2f,0x68); WHITE=(255,255,255)
+PLUM=(0x2b,0x65,0xa0); WHITE=(255,255,255)
 f=T1Font('/usr/share/fonts/X11/Type1/c0632bt_.pfb'); gs=f.getGlyphSet()
 g=gs['A']
 bp=BoundsPen(gs); g.draw(bp); x0,y0,x1,y1=bp.bounds
@@ -11,7 +11,7 @@ bp=BoundsPen(gs); g.draw(bp); x0,y0,x1,y1=bp.bounds
 H=58; s=H/(y1-y0); w=(x1-x0)*s
 tx=(100-w)/2 - x0*s; ty=(100+H)/2 + y0*s  # flip y
 sp=SVGPathPen(gs); g.draw(sp); d=sp.getCommands()
-svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#7a2f68"/><path fill="#fff" transform="translate({tx:.2f} {ty:.2f}) scale({s:.5f} {-s:.5f})" d="{d}"/></svg>'''
+svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#2b65a0"/><path fill="#fff" transform="translate({tx:.2f} {ty:.2f}) scale({s:.5f} {-s:.5f})" d="{d}"/></svg>'''
 open('favicon.svg','w').write(svg)
 class Poly(BasePen):
     def __init__(s,gs): super().__init__(gs); s.polys=[]; s.cur=[]
@@ -30,7 +30,7 @@ def render(size,rounded=True,pad_rx=0.18):
     if rounded: dr.rounded_rectangle([0,0,S-1,S-1],radius=int(S*pad_rx),fill=PLUM)
     else: dr.rectangle([0,0,S-1,S-1],fill=PLUM)
     k=S/100
-    # even-odd fill: draw outer contours white, then counters plum via XOR mask
+    # even-odd fill: draw outer contours white, then counters accent via XOR mask
     mask=Image.new('1',(S,S),0)
     for poly in pp.polys:
         pts=[((tx+x*s)*k,(ty-y*s)*k) for x,y in poly]
