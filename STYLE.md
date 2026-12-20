@@ -13,7 +13,7 @@ One look for the personal site and the blog. It is kept apart from the lab site 
 | Background (warm off-white, kept from the Substack) | `#F4F0E7` | `#17141A` |
 | Text | `#1E1B1F` | `#ECE7EE` |
 | Secondary text | `#68626C` | `#A79FAB` |
-| Accent: links, buttons | `#7A2F68` (plum) | `#D7A1C8` |
+| Accent: links, buttons | `#7A2F68` (plum) | `#B990B0` (dusty mauve) |
 
 Use the accent sparingly, for links and the subscribe button. Plum on the background is 7.6:1, and white text on plum buttons is 8.6:1. Both pass WCAG AA.
 
