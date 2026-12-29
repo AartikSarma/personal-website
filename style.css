@@ -77,3 +77,9 @@ ul.dated .date { color: var(--muted); font-size: 0.9rem; padding-top: 0.15rem; }
 .social a { color: var(--muted); display: inline-flex; }
 .social a:hover, .social a:focus-visible { color: var(--link); }
 .social svg { width: 1.3rem; height: 1.3rem; fill: currentColor; }
+
+p.role { color: var(--muted); margin-top: -0.5rem; }
+ul.plain { list-style: none; margin: 0 0 1.25rem; padding: 0; }
+ul.plain li { margin-bottom: 0.5rem; }
+ul.plain strong { font-weight: 700; }
+.nowrap { white-space: nowrap; }
