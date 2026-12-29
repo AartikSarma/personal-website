@@ -71,3 +71,9 @@ ul.dated li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 
 ul.dated strong { font-weight: 700; }
 ul.dated .date { color: var(--muted); font-size: 0.9rem; padding-top: 0.15rem; }
 @media (max-width: 32rem) { ul.dated li { grid-template-columns: 1fr; gap: 0; } }
+
+/* Social icons under the contact line: one colour, quiet until hovered. */
+.social { display: flex; gap: 1.1rem; margin-top: -0.25rem; }
+.social a { color: var(--muted); display: inline-flex; }
+.social a:hover, .social a:focus-visible { color: var(--link); }
+.social svg { width: 1.3rem; height: 1.3rem; fill: currentColor; }
